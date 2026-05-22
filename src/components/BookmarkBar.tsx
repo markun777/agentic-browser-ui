@@ -21,7 +21,7 @@ export function BookmarkBar({ items, onMore }: BookmarkBarProps) {
   const defaultItems = items ?? [{ label: 'Collection' }]
 
   return (
-    <div className="flex gap-[12px] items-center h-[24px]">
+    <div className="inline-flex gap-[12px] items-center h-[24px]">
       {/* left divider — source: 1708:30229 */}
       <div className="shrink-0" style={{ width: 2, height: 24 }}>
         <DividerSvg className="w-full h-full" />
